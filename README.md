@@ -2,7 +2,7 @@
 
 A student has 8/10 on a brief and 40/50 on a portfolio. The 40-point lab is blank. In a posted, points-based Canvas course, the current score is **80%**. The final score calculation gives **48%**. Before explaining that difference to a student, find out what happened to the lab.
 
-[Download the practice workbook](https://bulldo.gs/downloads/canvas-gradebook-review.xlsx?utm_source=github&utm_medium=canvas_lms_topic&utm_campaign=gradebook_review) or [get the same workbook from this repository](./gradebook-review.xlsx). In Google Sheets, choose **File → Import → Upload** and open the downloaded XLSX in a new spreadsheet. It also opens in Excel. The six records are fictional.
+[Download the practice workbook](https://bulldo.gs/downloads/canvas-gradebook-review.xlsx?utm_source=github&utm_medium=canvas_lms_topic&utm_campaign=gradebook_review) or [download the same workbook from the GitHub release](https://github.com/bulldo-gs/canvas-gradebook-review/releases/latest/download/gradebook-review.xlsx). In Google Sheets, choose **File → Import → Upload** and open the downloaded XLSX in a new spreadsheet. It also opens in Excel. The six records are fictional.
 
 ## Run the grade-return exercise
 
